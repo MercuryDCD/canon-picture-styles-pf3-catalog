@@ -3884,7 +3884,10 @@
                         <strong>Error 'Slot style envelope is disabled or inconsistent':</strong> El slot no está inicializado en la cámara. <em>Solución infalible:</em> Abre EOS Utility, carga cualquier .pf3 en esa ranura para que Canon formatee la estructura de memoria, cierra EOS Utility y luego inyecta tu LUT con Canon Style Studio.
                     </div>
                     <div class="guide-tip-item" data-i18n="guide.tip_controls_mismatch_html">
-                        <strong>Error 'Slot Basic controls differ':</strong> Los ajustes de Contraste, Saturación, Tono o Umbral no coinciden. <em>Solución:</em> Iguala los 4 deslizadores en el panel lateral de Canon Style Studio a los números que indica el reporte de la cámara.
+                        <strong>Error 'Slot Basic controls differ':</strong> Alguno de los 6 controles básicos (<em>Contrast, Saturation, Color Tone, Strength, Fineness, Threshold</em>) no coincide con el slot de destino. <em>Solución:</em> Iguala cada <code>candidateValue</code> en Canon Style Studio al <code>slotValue</code> del reporte (<code>app_data/logs/camera_install/</code>), o cámbialos en la cámara.
+                    </div>
+                    <div class="guide-tip-item" data-i18n="guide.tip_keyerror_4148_html">
+                        <strong>Error 'KeyError: 4148' (o carpetas de log vacías):</strong> Es el campo <code>0x1034</code> (<em>Fineness</em>), ausente en <code>.pf3</code> antiguos de 434.487 bytes. Si <em>Base Picture Style</em> quedó en <strong>Imported PF3</strong>, cámbialo a <strong>Neutral</strong> para subir LUTs PNG; si quieres instalar ese <code>.pf3</code> antiguo, usa EOS Utility 3.
                     </div>
                     <div class="guide-tip-item" data-i18n="guide.tip_camera_settings_html">
                         <strong>Ajustes de la cámara:</strong> Desactiva Wi-Fi/Bluetooth en el menú de la cámara (llave inglesa) y pon el dial en <strong>P, Tv, Av o M</strong>. En modo Auto o Vídeo el bus de Picture Styles queda bloqueado.
